@@ -5,4 +5,5 @@
   </Configurations>
   <Project Path="Lab_04_1/Lab_04_1.vcxproj" />
   <Project Path="Lab_04_2/Lab_04_2.vcxproj" />
+  <Project Path="Lab_04_3/Lab_04_3.vcxproj" />
 </Solution>
